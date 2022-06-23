@@ -24,4 +24,25 @@
 
 #### 1. 报警业务流程
 
+.： 
+    ![.： 
+](https://github.com/guoshijiang/hunter-docs/blob/main/img/2.svg)
+
+#### 2. 交易描述匹配引擎业务流程
+
+.： 
+    ![.： 
+](https://github.com/guoshijiang/hunter-docs/blob/main/img/3.svg)
+
+#### 3. 策略配置引擎业务流程
+
+.： 
+    ![.： 
+](https://github.com/guoshijiang/hunter-docs/blob/main/img/4.svg)
+
+#### 4. 交易模拟业务流程
+
+.： 
+    ![.： 
+](https://github.com/guoshijiang/hunter-docs/blob/main/img/5.svg)
 
